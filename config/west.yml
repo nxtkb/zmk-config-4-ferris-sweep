@@ -11,6 +11,9 @@ manifest:
       remote: zmkfirmware
       revision: 8feeb52eafc716c1697cfe0515e98b78281c3543
       import: app/west.yml
+    - name: zmk-feature-adafruit-ble-dfu
+      remote: nxtkb
+      revision: 3b51523ae29931bbee2884f7c9c63fe369ed9168
     - name: zmk-feature-codex-micro
       remote: nxtkb
       revision: 0240a936280eb9ecec769279715999968b9760cd
