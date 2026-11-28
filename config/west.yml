@@ -16,7 +16,7 @@ manifest:
       revision: 3b51523ae29931bbee2884f7c9c63fe369ed9168
     - name: zmk-feature-codex-micro
       remote: nxtkb
-      revision: 0240a936280eb9ecec769279715999968b9760cd
+      revision: 14326d7f7adb129ba44ab44cc5b95a0e3b25ee64
     - name: zmk-behavior-report
       remote: nxtkb
       revision: 476f43da1f98b4a6150c9c0e499a257bd64a29a0
