@@ -23,6 +23,9 @@ include:
     shield: cradio_left
     artifact-name: cradio_left
     snippet: studio-rpc-usb-uart nxtkb-codex-micro-usb nxtkb-codex-micro-ble nxtkb-codex-micro-compat-identity
+    cmake-args: >-
+      -DEXTRA_CONF_FILE="$zmk_config/pointing.conf"
+      -DEXTRA_DTC_OVERLAY_FILE="$zmk_config/pointing.overlay"
     #snippet: zmk-usb-logging
   - board: nice_nano//zmk
     shield: cradio_right

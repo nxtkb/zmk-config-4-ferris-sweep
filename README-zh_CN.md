@@ -25,6 +25,8 @@
 ## 固件与改键
 
 [下载发布固件](https://github.com/nxtkb/zmk-config-4-ferris-sweep/releases)，按使用指南选择对应硬件的左右半固件。
+使用兼容的左半固件时，可以在 [NXTKB App](https://nxtkb.com/zh/app/) 调节鼠标键的光标和滚动速度。键盘会分别保存 USB 和各个蓝牙档位的设置。
+
 日常改键可使用 [ZMK Studio](https://zmk.studio/)；需要修改固件功能时：
 
 1. Fork 本仓库，修改键位或配置文件。

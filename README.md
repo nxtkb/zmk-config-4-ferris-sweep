@@ -26,6 +26,8 @@ See the [product page](https://nxtkb.com/products/ferris-sweep/) for specificati
 ## Firmware and Keymap Changes
 
 [Download release firmware](https://github.com/nxtkb/zmk-config-4-ferris-sweep/releases) and choose the matching left/right pair in the user guide.
+With compatible left-half firmware, the [NXTKB App](https://nxtkb.com/app/) can adjust pointer and scroll speed for mouse keys. The keyboard saves separate values for USB and each Bluetooth profile.
+
 Use [ZMK Studio](https://zmk.studio/) for everyday keymap edits. To change firmware features:
 
 1. Fork this repository and edit the keymap or configuration files.
