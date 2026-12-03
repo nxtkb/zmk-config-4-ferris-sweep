@@ -23,6 +23,6 @@ manifest:
       import: west.yml
     - name: cirque-input-module
       remote: nxtkb
-      revision: 54f6f8c62dc5ecdc3c228224b4b45edd71037852
+      revision: f83796ac4ebf9b82f77bfa131c7240fc95b1354f
   self:
     path: config
