@@ -21,6 +21,9 @@ manifest:
       remote: nxtkb
       revision: 476f43da1f98b4a6150c9c0e499a257bd64a29a0
       import: west.yml
+    - name: zmk-feature-hardware-discovery
+      remote: nxtkb
+      revision: b64bafe0e67e9d45861bc8958e1a686bbdfbbe47
     - name: cirque-input-module
       remote: nxtkb
       revision: f83796ac4ebf9b82f77bfa131c7240fc95b1354f
