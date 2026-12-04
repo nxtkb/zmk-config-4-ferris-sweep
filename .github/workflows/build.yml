@@ -18,3 +18,6 @@ jobs:
     with:
       build_matrix_path: build.yaml
       archive_name: ferris-sweep-firmware
+      patch_modules: |
+        zmk-feature-codex-micro
+        .

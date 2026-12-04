@@ -160,5 +160,7 @@
             >;
         };
 #endif
+        studio_extra_1 { status = "reserved"; };
+        studio_extra_2 { status = "reserved"; };
     };
 };
