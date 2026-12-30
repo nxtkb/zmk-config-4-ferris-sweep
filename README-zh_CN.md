@@ -1,5 +1,10 @@
 # NXTKB Ferris Sweep ZMK 配置
 
+> [!IMPORTANT]
+> **Ferris Sweep 固件已迁移至 [Ferris-Sweep-RMK](https://github.com/nxtkb/Ferris-Sweep-RMK)。** [下载最新版 RMK 左右手固件](https://github.com/nxtkb/Ferris-Sweep-RMK/releases/latest)。下方说明适用于原有的 ZMK 配置。
+>
+> **Ferris Sweep firmware has moved to [Ferris-Sweep-RMK](https://github.com/nxtkb/Ferris-Sweep-RMK).** [Download the latest RMK firmware for both halves](https://github.com/nxtkb/Ferris-Sweep-RMK/releases/latest). The instructions below cover the original ZMK configuration.
+
 [![Firmware Build](https://img.shields.io/github/actions/workflow/status/nxtkb/zmk-config-4-ferris-sweep/build.yml?branch=main&label=firmware%20build&style=flat-square)](https://github.com/nxtkb/zmk-config-4-ferris-sweep/actions/workflows/build.yml)
 [![Official Docs](https://img.shields.io/badge/docs-nxtkb.com-007c78?style=flat-square)](https://nxtkb.com/zh/docs/setup/ferris-sweep/)
 [![Keymap Source](https://img.shields.io/badge/keymap-cradio.keymap-5f6fbf?style=flat-square)](./config/cradio.keymap)
